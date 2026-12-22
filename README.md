@@ -10,7 +10,7 @@
 
 ## 🌐 Live Deployments
 
-- **Frontend Live URL (Vercel):** [https://sheetsync-client.vercel.app](https://sheetsync-client.vercel.app)
+- **Frontend Live URL (Vercel):** [https://sheetsync-client.vercel.app](https://sheet-sync-azure.vercel.app/)
 ---
 
 ## 📖 Overview
